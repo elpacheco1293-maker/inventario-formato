@@ -72,7 +72,7 @@ table.lst{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.5pt
 .foot img{height:4.5mm}
 
 /* ---------- Impresión ---------- */
-@page{size:auto;margin:14mm;
+@page{size:A4 portrait;margin:10mm;
   @bottom-right{content:"Página " counter(page) " de " counter(pages);font-size:8pt;color:#6a6f87}
   @bottom-left{content:"Nexocorp · Inventario Cadena de Frío";font-size:8pt;color:#6a6f87}
 }
@@ -89,9 +89,6 @@ table.lst{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.5pt
 <div class="toolbar">
   <img src="data:image/png;base64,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" alt="">
   <span class="ttl">Formato de inventario · Cadena de Frío</span>
-  <label class="opt">Papel
-    <select id="paper"><option value="auto">Automático (el de la impresora)</option><option value="letter">Carta</option><option value="legal">Oficio</option><option value="A4">A4</option></select>
-  </label>
   <label class="opt">Orientación
     <select id="orient"><option value="portrait">Vertical</option><option value="landscape">Horizontal</option></select>
   </label>
@@ -241,16 +238,12 @@ $('optLoc').onchange = render;
 $('resp').oninput = e=>{ $('mResp').textContent = $('sNom').textContent = e.target.value; if(!e.target.value) $('mResp').innerHTML='&nbsp;'; };
 $('sup').oninput = e=>{ $('mSup').textContent = $('sSupNm').textContent = e.target.value; if(!e.target.value){ $('mSup').innerHTML='&nbsp;'; $('sSupNm').innerHTML='&nbsp;'; } };
 $('seq').oninput = e=>{ const n=parseInt(e.target.value); if(n>=1){ saveSeq(n); $('code').textContent='Inv-'+pad2(n)+'-'+ymKey(); } };
-function applyPage(){
-  const paper=$('paper').value, o=$('orient').value, land=o==='landscape';
-  let st=$('pageStyle'); if(!st){ st=document.createElement('style'); st.id='pageStyle'; document.head.appendChild(st); }
-  st.textContent = `@page{size:${paper==='auto'?'auto':paper+' '+o};margin:14mm}`;
-  $('orient').disabled = paper==='auto';
-  const w = {auto:[210,297],letter:[215.9,279.4],legal:[215.9,355.6],A4:[210,297]}[paper];
-  $('sheet').style.width = (land && paper!=='auto' ? w[1] : w[0]) + 'mm';
-}
-$('paper').onchange = $('orient').onchange = applyPage;
-applyPage();
+$('orient').onchange = e=>{
+  const land = e.target.value==='landscape';
+  let st = $('pageStyle'); if(!st){ st=document.createElement('style'); st.id='pageStyle'; document.head.appendChild(st); }
+  st.textContent = `@page{size:A4 ${e.target.value};margin:10mm}`;
+  $('sheet').style.width = land ? '297mm' : '210mm';
+};
 ['dragover','dragenter'].forEach(ev=>document.addEventListener(ev,e=>{e.preventDefault();document.body.classList.add('drop');}));
 ['dragleave','drop'].forEach(ev=>document.addEventListener(ev,e=>{e.preventDefault();document.body.classList.remove('drop');}));
 document.addEventListener('drop',e=>handleFile(e.dataTransfer.files[0]));
